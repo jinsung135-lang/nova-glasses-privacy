@@ -7,7 +7,7 @@ Nova Glasses AI ("we", "our", or "us") respects your privacy and is committed to
 ## 1. Information We Access & How We Use It
 Our app requires specific device permissions strictly to provide real-time smart glasses companion features:
 - **Microphone / Audio (`RECORD_AUDIO`):** Used solely to capture voice input for real-time speech-to-text translation and AI voice assistant queries. Audio is processed locally or sent directly to the third-party AI APIs configured by you.
-- **Bluetooth & Nearby Devices (`BLUETOOTH_CONNECT`, `BLUETOOTH_SCAN`):** Used to connect and communicate with your compatible smart glasses (e.g., W610 / HeyCyan).
+- **Bluetooth & Nearby Devices (`BLUETOOTH_CONNECT`, `BLUETOOTH_SCAN`):** Used to connect and communicate with your compatible smart glasses (e.g., W610 and compatible BLE smart glasses).
 - **Camera & Photos / Storage (`CAMERA`, `READ_MEDIA_IMAGES`):** Used only when you capture or select photos for AI vision Q&A and image translation.
 - **Location (`ACCESS_FINE_LOCATION`):** Required by the Android OS exclusively to scan for nearby Bluetooth Low Energy (BLE) smart glasses. We do not track or store your GPS location history.
 
